@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pranaya Prasai | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header section -->
+    <header class="header">
+        <a href="#" class="logo">Portfolio</a>
+
+        <i class="fa-solid fa-bars" id="menu-icon"></i>
+        <nav class="navbar">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Skills</a>
+            <a href="#portfolio">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Home section -->
+    <section class="home" id="home">
+        <div class="home-content">
+            <h3>Hello, It's Me</h3>
+            <h1>Pranaya Prasai</h1>
+            <h3>And I'm a <span class="multiple-text">Frontend Developer</span></h3>
+            
+            <p>I'm a passionate and motivated BSc.CSIT student focused on web development. 
+               I love building responsive and user-friendly websites while constantly improving my coding skills.</p>
+
+            <div class="social-media">
+                <a href="https://facebook.com/" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="https://instagram.com/" target="_blank"><i class="fa-brands fa-square-instagram"></i></a>
+                <a href="https://linkedin.com/" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+            <a href="Pranaya_Prasai_CV.pdf" class="btn" download>Download CV</a>
+        </div>
+        <div class="home-img">
+            <img src="images/aa.jpg" alt="Pranaya Prasai">
+        </div>
+    </section>
+
+    <!-- About section -->
+    <section class="about" id="about">
+        <div class="about-img">
+            <img src="images/pp.jpg" alt="Pranaya Prasai">
+        </div>
+        <div class="about-content">
+            <h2 class="heading">About <span>Me</span></h2>
+            <h3>Frontend Developer</h3>
+            <p>Hi! I'm Pranaya Prasai, a Computer Science student currently pursuing a BSc.CSIT degree from 
+               St. Lawrence College (TU affiliated). I enjoy turning ideas into functional and visually appealing websites.
+               My goal is to gain hands-on experience in real-world projects, strengthen my development skills, 
+               and contribute to impactful digital solutions.</p>
+            <a href="#contact" class="btn">Contact Me</a>
+        </div>
+    </section>
+
+    <!-- Skills / Services -->
+    <section class="services" id="services">
+        <h2 class="heading">My <span>Skills</span></h2>
+        <div class="services-container">
+            <div class="services-box">
+                <i class="fa-solid fa-code"></i>
+                <h3>Web Development</h3>
+                <p>Experienced in building responsive websites using HTML, CSS, and JavaScript. 
+                   I focus on clean, organized, and modern design.</p>
+            </div>
+
+            <div class="services-box">
+                <i class="fa-brands fa-php"></i>
+                <h3>PHP Development</h3>
+                <p>Familiar with PHP for backend development, database connection, and CRUD operations 
+                   for small to mid-level web applications.</p>
+            </div>
+
+            <div class="services-box">
+                <i class="fa-brands fa-java"></i>
+                <h3>Java Programming</h3>
+                <p>Skilled in Java fundamentals and OOP principles with hands-on experience 
+                   in creating simple console and GUI applications.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="portfolio" id="portfolio">
+        <h2 class="heading">My <span>Projects</span></h2>
+        <div class="portfolio-container">
+           
+        <div class="portfolio-box">
+            <img src="images/project1.png" alt="Login Register Page">
+            <div class="portfolio-layer">
+                <h4>Login & Register System</h4>
+                <p>A user authentication system built using PHP, MySQL, and JavaScript with secure login, registration, and form validation.</p>
+                <a href="#"><i class="fa-solid fa-up-right-from-square"></i></a>
+            </div>
+        </div>
+
+            <div class="portfolio-box">
+                <img src="images/project33.png" alt="Java Calculator">
+                <div class="portfolio-layer">
+                    <h4>Java Calculator</h4>
+                    <p>A basic calculator built using Java, implementing core programming logic and OOP concepts.</p>
+                    <a href="#"><i class="fa-solid fa-up-right-from-square"></i></a>
+                </div>
+            </div>
+
+              <div class="portfolio-box">
+            <img src="images/project3.png" alt="PHP CRUD App">
+            <div class="portfolio-layer">
+                <h4>PHP CRUD App</h4>
+                <p>A simple CRUD (Create, Read, Update, Delete) web application built using PHP and MySQL for managing data efficiently.</p>
+                <a href="#"><i class="fa-solid fa-up-right-from-square"></i></a>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+        <h2 class="heading">Contact <span>Me!</span></h2>
+        <form action="#">
+            <div class="input-box">
+                <input type="text" placeholder="Full Name">
+                <input type="email" placeholder="Email Address">
+            </div>
+            <div class="input-box">
+                <input type="number" placeholder="Mobile Number">
+                <input type="text" placeholder="Subject">
+            </div>
+            <textarea cols="30" rows="10" placeholder="Your Message"></textarea>
+            <input type="submit" value="Send Message" class="btn">
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-text">
+            <p>© 2025 Pranaya Prasai | All Rights Reserved.</p>
+        </div>
+        <div class="footer-iconTop">
+            <a href="#home"><i class="fa-solid fa-arrow-up"></i></a>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="script.js"></script>
+</body>
+</html>
